@@ -1,0 +1,405 @@
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter floor number: Request Added Successfully!
+Request ID: 1
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter floor number: Request Added Successfully!
+Request ID: 2
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter floor number: Request Added Successfully!
+Request ID: 3
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter floor number: Request Added Successfully!
+Request ID: 4
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter request id: Request 3 cancelled.
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter request id: Enter new floor number: Request 4 now goes to floor 7.
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Request ID: 1 | Floor: 4
+Request ID: 2 | Floor: 9
+Request ID: 4 | Floor: 7
+Pending requests: 3 / 5
+Next to serve: Request 1 (floor 4)
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Serving request 1: moving from floor 1 to floor 4
+
+===== Elevator Request Simulator =====
+Elevator is at floor 4
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Serving request 2: moving from floor 4 to floor 9
+
+===== Elevator Request Simulator =====
+Elevator is at floor 9
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Current floor: 9
+Pending requests (Queue): 1 / 5
+Recent floors (Stack): 2 / 5
+Service logs (Linked List): 2
+All requests (BST): 3
+Total floors moved: 8
+
+===== Elevator Request Simulator =====
+Elevator is at floor 9
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Request 2 (floor 9) was undone and is waiting again.
+Elevator went back to floor 4.
+
+===== Elevator Request Simulator =====
+Elevator is at floor 4
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Request ID: 4 | Floor: 7
+Request ID: 2 | Floor: 9
+Pending requests: 2 / 5
+Next to serve: Request 4 (floor 7)
+
+===== Elevator Request Simulator =====
+Elevator is at floor 4
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Recent served floors (latest first): 4 
+Last served floor (top): 4
+Stack size: 1 / 5
+
+===== Elevator Request Simulator =====
+Elevator is at floor 4
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Request 1: moved from floor 1 to floor 4
+Total logs: 1
+
+===== Elevator Request Simulator =====
+Elevator is at floor 4
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter request id: Found: Request 2 -> Floor 9 (still waiting)
+
+===== Elevator Request Simulator =====
+Elevator is at floor 4
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter request id: Log of request 1 deleted.
+
+===== Elevator Request Simulator =====
+Elevator is at floor 4
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: No service logs yet.
+
+===== Elevator Request Simulator =====
+Elevator is at floor 4
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Current floor: 4
+Pending requests (Queue): 2 / 5
+Recent floors (Stack): 1 / 5
+Service logs (Linked List): 0
+All requests (BST): 3
+Total floors moved: 3
+
+===== Elevator Request Simulator =====
+Elevator is at floor 4
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Goodbye!

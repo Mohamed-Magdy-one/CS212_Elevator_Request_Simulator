@@ -1,0 +1,106 @@
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter floor number: Request Added Successfully!
+Request ID: 1
+
+===== Elevator Request Simulator =====
+Elevator is at floor 1
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Serving request 1: moving from floor 1 to floor 8
+
+===== Elevator Request Simulator =====
+Elevator is at floor 8
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: -- Inorder (sorted by ID) --
+Request ID: 1 | Floor: 8 | served
+-- Preorder --
+Request ID: 1 | Floor: 8 | served
+-- Postorder --
+Request ID: 1 | Floor: 8 | served
+
+===== Elevator Request Simulator =====
+Elevator is at floor 8
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Enter request id: Found: Request 1 -> Floor 8 (served)
+
+===== Elevator Request Simulator =====
+Elevator is at floor 8
+1.  Add floor request
+2.  Serve next request
+3.  Serve all requests (full trip)
+4.  Cancel a request
+5.  Change floor of a request
+6.  Show pending requests (Queue)
+7.  Show recent served floors (Stack)
+8.  Undo last served request (Stack)
+9.  Show service logs (Linked List)
+10. Search logs by floor (Linked List)
+11. Delete a service log (Linked List)
+12. Search request by number (BST)
+13. Show all requests (BST in/pre/post order)
+14. Served floors report (Insertion Sort)
+15. Show summary
+0.  Exit
+Choice: Goodbye!

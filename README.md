@@ -25,6 +25,15 @@ No STL containers are used. The only library included is `<iostream>`.
 | 4 | Ahmed Emam | 200079690 | Linked List + Insertion Sort |
 | 5 | Yasser Walid | 200077037 | BST, complexity analysis, tests |
 
+## Setup
+
+1. Install a C++ compiler if you do not have one:
+   - Windows: Code::Blocks (the "mingw-setup" version, which includes the g++ compiler), Dev-C++, or Visual Studio.
+   - Linux / macOS: g++ or clang++ (usually already installed).
+2. Download this repository: click **Code → Download ZIP** on GitHub and extract it, or run  
+   `git clone https://github.com/Mohamed-Magdy-one/CS212_Elevator_Request_Simulator.git`
+3. No other libraries or files are needed. The whole program is in `Source_Code/main.cpp`.
+
 ## How to Compile
 
 You need any C++ compiler (g++, clang++, or Visual Studio / Code::Blocks / Dev-C++).
